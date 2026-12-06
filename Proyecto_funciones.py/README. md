@@ -1,0 +1,10 @@
+
+## Proyecto_funciones
+
+Este proyecto tienen como finalidad crear módulos e importarlo a un programa principal
+para practicar la importación.
+
+## Instalacion
+
+```bash
+pip install Proyecto_funciones 
